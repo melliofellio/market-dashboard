@@ -1,10 +1,10 @@
-MARKET DASHBOARD DIGEST. Data generated Mon Nov 30, 2026 08:46 PM CST (after close run). 46 indicators; 3 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Tue Dec 01, 2026 09:31 AM CST (morning catch-up run). 46 indicators; 3 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 Stale: WTI crude oil (last 2026-11-24); CPI, year over year (last 2026-09-01); Core CPI, year over year (last 2026-09-01)
 
 ## Market snapshot
 - S&P 500: 7,344.73 (as of 2026-11-30) | vs prior obs 2026-11-27: +0.65% | week-to-date +0.65% | week in progress | percentile in own history: 83 | From record high: -6.1% | Record close: 7,818.93 (2026-10-06)
-- Nasdaq Composite: 24,129.50 (as of 2026-11-27) | vs prior obs 2026-11-25: +2.31% | week-to-date +6.68% | week complete | percentile in own history: 80
+- Nasdaq Composite: 24,479.21 (as of 2026-11-30) | vs prior obs 2026-11-27: +1.45% | week-to-date +1.45% | week in progress | percentile in own history: 81
 - Dow Jones Industrial: 50,823.73 (as of 2026-11-30) | vs prior obs 2026-11-27: +0.10% | week-to-date +0.10% | week in progress | percentile in own history: 85
 - 10-year Treasury yield: 4.93% (as of 2026-11-30) | vs prior obs 2026-11-27: -1 bp | week-to-date -1.00 bp | week in progress | percentile in own history: 94
 - 2-year Treasury yield: 4.74% (as of 2026-11-30) | vs prior obs 2026-11-27: +5 bp | week-to-date +5.00 bp | week in progress | percentile in own history: 90
@@ -21,7 +21,7 @@ Stale: WTI crude oil (last 2026-11-24); CPI, year over year (last 2026-09-01); C
 - Bitcoin vs 50-week MA, at the last weekly close: -19.6% (as of 2026-11-28) | vs prior obs 2026-11-21: -0.4 | percentile in own history: 49 | Latest daily close (2026-11-30) vs MA: -19.3% ($59,540) | 50-week MA: $73,798 | Last weekly close: $59,316 (2026-11-28)
 - Gold (XAU/USD spot): $3,630.81 (as of 2026-11-30) | vs prior obs 2026-11-29: -0.65% | week-to-date -0.65% | week in progress | percentile in own history: 22
 - Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.2970 (as of 2026-11-30) | vs prior obs 2026-11-27: -0.94% | week-to-date -0.94% | week in progress | percentile in own history: 84
-- Small caps vs large caps (IWM/SPY): 0.3733 (as of 2026-11-30) | vs prior obs 2026-11-27: -0.70% | week-to-date -0.70% | week in progress | percentile in own history: 59
+- Small caps vs large caps (IWM/SPY): 0.3733 (as of 2026-11-30) | vs prior obs 2026-11-27: -0.70% | week-to-date -0.70% | week in progress | percentile in own history: 58
 
 ## Leading indicators
 - Yield curve: 10-yr minus 3-month: 0.61 pp (as of 2026-11-30) | vs prior obs 2026-11-27: +2 bp | week-to-date +2.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 80
