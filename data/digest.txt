@@ -1,9 +1,9 @@
-MARKET DASHBOARD DIGEST. Data generated Thu Dec 10, 2026 08:24 PM CST (after close run). 46 indicators; 0 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Fri Dec 11, 2026 08:58 AM CST (morning catch-up run). 46 indicators; 0 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 
 ## Market snapshot
-- S&P 500: 7,258.07 (as of 2026-12-09) | vs prior obs 2026-12-08: +0.01% | week-to-date -0.53% | week in progress | percentile in own history: 81 | From record high: -7.2% | Record close: 7,818.93 (2026-10-06)
-- Nasdaq Composite: 24,063.38 (as of 2026-12-09) | vs prior obs 2026-12-08: +0.16% | week-to-date -0.51% | week in progress | percentile in own history: 79
+- S&P 500: 7,046.57 (as of 2026-12-10) | vs prior obs 2026-12-09: -2.91% | week-to-date -3.43% | week in progress | percentile in own history: 78 | From record high: -9.9% | Record close: 7,818.93 (2026-10-06)
+- Nasdaq Composite: 23,334.34 (as of 2026-12-10) | vs prior obs 2026-12-09: -3.03% | week-to-date -3.52% | week in progress | percentile in own history: 72
 - Dow Jones Industrial: 49,148.59 (as of 2026-12-10) | vs prior obs 2026-12-09: -3.13% | week-to-date -3.18% | week in progress | percentile in own history: 76
 - 10-year Treasury yield: 4.93% (as of 2026-12-10) | vs prior obs 2026-12-09: +1 bp | week-to-date -8.00 bp | week in progress | percentile in own history: 93
 - 2-year Treasury yield: 4.78% (as of 2026-12-10) | vs prior obs 2026-12-09: +0 bp | week-to-date -1.00 bp | week in progress | percentile in own history: 92
@@ -25,8 +25,8 @@ Each indicator has its own as-of date. Week-to-date is measured from the prior w
 ## Leading indicators
 - Yield curve: 10-yr minus 3-month: 0.57 pp (as of 2026-12-10) | vs prior obs 2026-12-09: +3 bp | week-to-date -10.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 77
 - Yield curve: 10-yr minus 2-year: 0.15 pp (as of 2026-12-10) | vs prior obs 2026-12-09: +1 bp | week-to-date -7.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 33
-- High-yield credit spread (OAS): 3.65% (as of 2026-12-09) | vs prior obs 2026-12-08: +5 bp | week-to-date +10.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 96
-- Investment-grade credit spread (OAS): 0.95% (as of 2026-12-09) | vs prior obs 2026-12-08: +0 bp | week-to-date +1.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 84
+- High-yield credit spread (OAS): 3.76% (as of 2026-12-10) | vs prior obs 2026-12-09: +11 bp | week-to-date +21.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 98
+- Investment-grade credit spread (OAS): 0.97% (as of 2026-12-10) | vs prior obs 2026-12-09: +2 bp | week-to-date +3.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 89
 - Financial conditions (Chicago Fed NFCI): -0.42 (as of 2026-12-04) | vs prior obs 2026-11-27: +0.00 | 4 wk trend: worse | percentile in own history: 50
 - Initial jobless claims: 193,000 (as of 2026-12-05) | vs prior obs 2026-11-28: +6.63% | 4 wk trend: better | percentile in own history: 3
 - Building permits (thousands, annualized): 1,297 (as of 2026-10-01) | vs prior obs 2026-09-01: -7.22% | 3 mo trend: worse | percentile in own history: 13
