@@ -1,9 +1,9 @@
-MARKET DASHBOARD DIGEST. Data generated Fri Dec 11, 2026 08:25 PM CST (after close run). 46 indicators; 0 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Sat Dec 12, 2026 08:38 AM CST (morning catch-up run). 46 indicators; 0 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 
 ## Market snapshot
 - S&P 500: 7,066.17 (as of 2026-12-11) | vs prior obs 2026-12-10: +0.28% | week-to-date -3.16% | week complete | percentile in own history: 79 | From record high: -9.6% | Record close: 7,818.93 (2026-10-06)
-- Nasdaq Composite: 23,334.34 (as of 2026-12-10) | vs prior obs 2026-12-09: -3.03% | week-to-date -3.52% | week in progress | percentile in own history: 72
+- Nasdaq Composite: 23,587.96 (as of 2026-12-11) | vs prior obs 2026-12-10: +1.09% | week-to-date -2.48% | week complete | percentile in own history: 76
 - Dow Jones Industrial: 48,993.88 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.31% | week-to-date -3.48% | week complete | percentile in own history: 74
 - 10-year Treasury yield: 4.88% (as of 2026-12-11) | vs prior obs 2026-12-10: -5 bp | week-to-date -13.00 bp | week complete | percentile in own history: 92
 - 2-year Treasury yield: 4.74% (as of 2026-12-11) | vs prior obs 2026-12-10: -4 bp | week-to-date -5.00 bp | week complete | percentile in own history: 89
