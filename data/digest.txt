@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Sun Dec 13, 2026 08:32 PM CST (after close run). 46 indicators; 1 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Mon Dec 14, 2026 02:47 PM CST (after close run). 46 indicators; 1 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 Stale: WTI crude oil (last 2026-12-08)
 
@@ -19,22 +19,22 @@ Stale: WTI crude oil (last 2026-12-08)
 - Bitcoin (USD): $47,568 (as of 2026-12-13) | vs prior obs 2026-12-12: -0.08% | week-to-date +2.54% | week complete | percentile in own history: 1
 - Ethereum (USD): $1,469 (as of 2026-12-13) | vs prior obs 2026-12-12: +0.78% | week-to-date +2.67% | week complete | percentile in own history: 2
 - Bitcoin vs 50-week MA, at the last weekly close: -34.0% (as of 2026-12-12) | vs prior obs 2026-12-05: +7.0 | percentile in own history: 8 | Latest daily close (2026-12-13) vs MA: -34.0% ($47,568) | 50-week MA: $72,087 | Last weekly close: $47,606 (2026-12-12)
-- Gold (XAU/USD spot): $3,729.04 (as of 2026-12-13) | vs prior obs 2026-12-12: -0.01% | week-to-date -1.70% | week complete | percentile in own history: 24
-- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.3005 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.41% | week-to-date -0.47% | week complete | percentile in own history: 91
+- Gold (XAU/USD spot): $3,729.04 (as of 2026-12-13) | vs prior obs 2026-12-12: -0.01% | week-to-date -1.70% | week complete | percentile in own history: 23
+- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.3005 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.41% | week-to-date -0.47% | week complete | percentile in own history: 92
 - Small caps vs large caps (IWM/SPY): 0.3733 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.59% | week-to-date -1.47% | week complete | percentile in own history: 57
 
 ## Leading indicators
 - Yield curve: 10-yr minus 3-month: 0.51 pp (as of 2026-12-11) | vs prior obs 2026-12-10: -6 bp | week-to-date -16.00 bp | week complete | 4 wk trend: worse | percentile in own history: 72
 - Yield curve: 10-yr minus 2-year: 0.14 pp (as of 2026-12-11) | vs prior obs 2026-12-10: -1 bp | week-to-date -8.00 bp | week complete | 4 wk trend: worse | percentile in own history: 32
-- High-yield credit spread (OAS): 3.76% (as of 2026-12-10) | vs prior obs 2026-12-09: +11 bp | week-to-date +21.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 98
-- Investment-grade credit spread (OAS): 0.97% (as of 2026-12-10) | vs prior obs 2026-12-09: +2 bp | week-to-date +3.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 89
+- High-yield credit spread (OAS): 3.80% (as of 2026-12-11) | vs prior obs 2026-12-10: +4 bp | week-to-date +25.00 bp | week complete | 4 wk trend: worse | percentile in own history: 98
+- Investment-grade credit spread (OAS): 0.99% (as of 2026-12-11) | vs prior obs 2026-12-10: +2 bp | week-to-date +5.00 bp | week complete | 4 wk trend: worse | percentile in own history: 93
 - Financial conditions (Chicago Fed NFCI): -0.42 (as of 2026-12-04) | vs prior obs 2026-11-27: +0.00 | 4 wk trend: worse | percentile in own history: 50
 - Initial jobless claims: 193,000 (as of 2026-12-05) | vs prior obs 2026-11-28: +6.63% | 4 wk trend: better | percentile in own history: 3
 - Building permits (thousands, annualized): 1,297 (as of 2026-10-01) | vs prior obs 2026-09-01: -7.22% | 3 mo trend: worse | percentile in own history: 13
 - Consumer sentiment (U. Michigan): 48.0 (as of 2026-10-01) | vs prior obs 2026-09-01: -0.1 | 3 mo trend: worse | percentile in own history: 2
 - M2 money supply, year over year: 5.9% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.2 | 3 mo trend: flat | percentile in own history: 68
 - Bank reserves at the Fed: $2,992B (as of 2026-12-09) | vs prior obs 2026-12-02: +2.99% | 4 wk trend: flat | percentile in own history: 16
-- Reverse repo facility (overnight): $0B (as of 2026-12-11) | vs prior obs 2026-12-10: -2.3 | week-to-date -0.13 | week complete | percentile in own history: 8
+- Reverse repo facility (overnight): $0B (as of 2026-12-14) | vs prior obs 2026-12-11: -0.0 | week-to-date -0.05 | week in progress | percentile in own history: 7
 - Net liquidity (Fed assets - Treasury cash - reverse repo): $5,875B (as of 2026-12-09) | vs prior obs 2026-12-02: +1.75% | 4 wk trend: flat | percentile in own history: 37
 - Policy expectations: 2-yr yield minus Fed funds: 0.60 pp (as of 2026-12-11) | vs prior obs 2026-12-10: -4 bp | week-to-date -30.00 bp | week complete | percentile in own history: 89
 - Treasury volatility: 20-day std of 10-yr daily moves (bp): 5.6 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.6 | week-to-date -0.83 | week complete | 4 wk trend: better | percentile in own history: 71
