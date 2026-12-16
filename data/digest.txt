@@ -1,49 +1,49 @@
-MARKET DASHBOARD DIGEST. Data generated Tue Dec 15, 2026 01:51 PM CST (after close run). 46 indicators; 1 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Wed Dec 16, 2026 05:56 AM CST (morning catch-up run). 46 indicators; 8 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
-Stale: WTI crude oil (last 2026-12-08)
+Stale: WTI crude oil (last 2026-12-08); Building permits (thousands, annualized) (last 2026-10-01); Consumer sentiment (U. Michigan) (last 2026-10-01); M2 money supply, year over year (last 2026-10-01); Industrial production, year over year (last 2026-10-01); Real personal income ex-transfers, YoY (last 2026-10-01); Retail sales, year over year (nominal) (last 2026-10-01); Core PCE, year over year (last 2026-10-01)
 
 ## Market snapshot
-- S&P 500: 6,984.58 (as of 2026-12-14) | vs prior obs 2026-12-11: -1.15% | week-to-date -1.15% | week in progress | percentile in own history: 78 | From record high: -10.7% | Record close: 7,818.93 (2026-10-06)
-- Nasdaq Composite: 23,308.75 (as of 2026-12-14) | vs prior obs 2026-12-11: -1.18% | week-to-date -1.18% | week in progress | percentile in own history: 72
-- Dow Jones Industrial: 48,499.55 (as of 2026-12-14) | vs prior obs 2026-12-11: -1.01% | week-to-date -1.01% | week in progress | percentile in own history: 72
-- 10-year Treasury yield: 4.86% (as of 2026-12-14) | vs prior obs 2026-12-11: -2 bp | week-to-date -2.00 bp | week in progress | percentile in own history: 92
-- 2-year Treasury yield: 4.72% (as of 2026-12-14) | vs prior obs 2026-12-11: -2 bp | week-to-date -2.00 bp | week in progress | percentile in own history: 88
-- 4-week T-bill yield: 4.11% (as of 2026-12-11) | vs prior obs 2026-12-10: +0 bp | week-to-date +1.00 bp | week complete | percentile in own history: 42
-- Fed funds (effective): 4.14% (as of 2026-12-11) | vs prior obs 2026-12-10: +0 bp | week-to-date +25.00 bp | week complete | percentile in own history: 60
-- 10-year real yield (TIPS): 2.78% (as of 2026-12-14) | vs prior obs 2026-12-11: -1 bp | week-to-date -1.00 bp | week in progress | percentile in own history: 96
-- 10-year breakeven inflation: 2.08% (as of 2026-12-14) | vs prior obs 2026-12-11: -1 bp | week-to-date -1.00 bp | week in progress | percentile in own history: 2
+- S&P 500: 6,893.46 (as of 2026-12-15) | vs prior obs 2026-12-14: -1.30% | week-to-date -2.44% | week in progress | percentile in own history: 73 | From record high: -11.8% | Record close: 7,818.93 (2026-10-06)
+- Nasdaq Composite: 23,106.43 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.87% | week-to-date -2.04% | week in progress | percentile in own history: 70
+- Dow Jones Industrial: 47,713.51 (as of 2026-12-15) | vs prior obs 2026-12-14: -1.62% | week-to-date -2.61% | week in progress | percentile in own history: 68
+- 10-year Treasury yield: 4.84% (as of 2026-12-15) | vs prior obs 2026-12-14: -2 bp | week-to-date -4.00 bp | week in progress | percentile in own history: 92
+- 2-year Treasury yield: 4.67% (as of 2026-12-15) | vs prior obs 2026-12-14: -5 bp | week-to-date -7.00 bp | week in progress | percentile in own history: 84
+- 4-week T-bill yield: 4.11% (as of 2026-12-14) | vs prior obs 2026-12-11: +0 bp | week-to-date +0.00 bp | week in progress | percentile in own history: 42
+- Fed funds (effective): 4.14% (as of 2026-12-14) | vs prior obs 2026-12-13: +0 bp | week-to-date +0.00 bp | week in progress | percentile in own history: 60
+- 10-year real yield (TIPS): 2.77% (as of 2026-12-15) | vs prior obs 2026-12-14: -1 bp | week-to-date -2.00 bp | week in progress | percentile in own history: 95
+- 10-year breakeven inflation: 2.07% (as of 2026-12-15) | vs prior obs 2026-12-14: -1 bp | week-to-date -2.00 bp | week in progress | percentile in own history: 2
 - 30-yr mortgage rate: 7.23% (as of 2026-12-10) | vs prior obs 2026-12-03: +2 bp | percentile in own history: 94
 - US dollar (broad, trade-weighted): 125.16 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.03% | week-to-date +0.46% | week complete | percentile in own history: 86
 - WTI crude oil: $84.21 (as of 2026-12-08) | vs prior obs 2026-12-07: +0.75% | week-to-date -1.10% | week in progress | percentile in own history: 78 | STALE
-- VIX (S&P 500 implied volatility): 24.61 (as of 2026-12-14) | vs prior obs 2026-12-11: +1.36 | week-to-date +1.36 | week in progress | percentile in own history: 93
-- Bitcoin (USD): $45,703 (as of 2026-12-14) | vs prior obs 2026-12-13: -3.92% | week-to-date -3.92% | week in progress | percentile in own history: 1
-- Ethereum (USD): $1,383 (as of 2026-12-14) | vs prior obs 2026-12-13: -5.83% | week-to-date -5.83% | week in progress | percentile in own history: 0
-- Bitcoin vs 50-week MA, at the last weekly close: -34.0% (as of 2026-12-12) | vs prior obs 2026-12-05: +7.0 | percentile in own history: 8 | Latest daily close (2026-12-14) vs MA: -36.6% ($45,703) | 50-week MA: $72,087 | Last weekly close: $47,606 (2026-12-12)
-- Gold (XAU/USD spot): $3,663.79 (as of 2026-12-14) | vs prior obs 2026-12-13: -1.75% | week-to-date -1.75% | week in progress | percentile in own history: 22
-- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.3014 (as of 2026-12-14) | vs prior obs 2026-12-11: +0.33% | week-to-date +0.33% | week in progress | percentile in own history: 94
-- Small caps vs large caps (IWM/SPY): 0.3741 (as of 2026-12-14) | vs prior obs 2026-12-11: +0.23% | week-to-date +0.23% | week in progress | percentile in own history: 58
+- VIX (S&P 500 implied volatility): 25.40 (as of 2026-12-15) | vs prior obs 2026-12-14: +0.79 | week-to-date +2.15 | week in progress | percentile in own history: 94
+- Bitcoin (USD): $44,238 (as of 2026-12-15) | vs prior obs 2026-12-14: -3.21% | week-to-date -7.00% | week in progress | percentile in own history: 0
+- Ethereum (USD): $1,379 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.32% | week-to-date -6.13% | week in progress | percentile in own history: 0
+- Bitcoin vs 50-week MA, at the last weekly close: -34.0% (as of 2026-12-12) | vs prior obs 2026-12-05: +7.0 | percentile in own history: 8 | Latest daily close (2026-12-15) vs MA: -38.6% ($44,238) | 50-week MA: $72,087 | Last weekly close: $47,606 (2026-12-12)
+- Gold (XAU/USD spot): $3,715.01 (as of 2026-12-15) | vs prior obs 2026-12-14: +1.40% | week-to-date -0.38% | week in progress | percentile in own history: 23
+- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.3013 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.06% | week-to-date +0.27% | week in progress | percentile in own history: 93
+- Small caps vs large caps (IWM/SPY): 0.3726 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.40% | week-to-date -0.17% | week in progress | percentile in own history: 55
 
 ## Leading indicators
-- Yield curve: 10-yr minus 3-month: 0.47 pp (as of 2026-12-14) | vs prior obs 2026-12-11: -4 bp | week-to-date -4.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 70
-- Yield curve: 10-yr minus 2-year: 0.14 pp (as of 2026-12-14) | vs prior obs 2026-12-11: +0 bp | week-to-date +0.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 32
+- Yield curve: 10-yr minus 3-month: 0.45 pp (as of 2026-12-15) | vs prior obs 2026-12-14: -2 bp | week-to-date -6.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 69
+- Yield curve: 10-yr minus 2-year: 0.17 pp (as of 2026-12-15) | vs prior obs 2026-12-14: +3 bp | week-to-date +3.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 34
 - High-yield credit spread (OAS): 3.85% (as of 2026-12-14) | vs prior obs 2026-12-11: +5 bp | week-to-date +5.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 98
 - Investment-grade credit spread (OAS): 1.01% (as of 2026-12-14) | vs prior obs 2026-12-11: +2 bp | week-to-date +2.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 95
 - Financial conditions (Chicago Fed NFCI): -0.42 (as of 2026-12-04) | vs prior obs 2026-11-27: +0.00 | 4 wk trend: worse | percentile in own history: 50
 - Initial jobless claims: 193,000 (as of 2026-12-05) | vs prior obs 2026-11-28: +6.63% | 4 wk trend: better | percentile in own history: 3
-- Building permits (thousands, annualized): 1,297 (as of 2026-10-01) | vs prior obs 2026-09-01: -7.22% | 3 mo trend: worse | percentile in own history: 13
-- Consumer sentiment (U. Michigan): 48.0 (as of 2026-10-01) | vs prior obs 2026-09-01: -0.1 | 3 mo trend: worse | percentile in own history: 2
-- M2 money supply, year over year: 5.9% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.2 | 3 mo trend: flat | percentile in own history: 68
+- Building permits (thousands, annualized): 1,297 (as of 2026-10-01) | vs prior obs 2026-09-01: -7.22% | 3 mo trend: worse | percentile in own history: 13 | STALE
+- Consumer sentiment (U. Michigan): 48.0 (as of 2026-10-01) | vs prior obs 2026-09-01: -0.1 | 3 mo trend: worse | percentile in own history: 2 | STALE
+- M2 money supply, year over year: 5.9% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.2 | 3 mo trend: flat | percentile in own history: 68 | STALE
 - Bank reserves at the Fed: $2,992B (as of 2026-12-09) | vs prior obs 2026-12-02: +2.99% | 4 wk trend: flat | percentile in own history: 16
 - Reverse repo facility (overnight): $0B (as of 2026-12-15) | vs prior obs 2026-12-14: +0.0 | week-to-date -0.04 | week in progress | percentile in own history: 7
 - Net liquidity (Fed assets - Treasury cash - reverse repo): $5,875B (as of 2026-12-09) | vs prior obs 2026-12-02: +1.75% | 4 wk trend: flat | percentile in own history: 37
-- Policy expectations: 2-yr yield minus Fed funds: 0.58 pp (as of 2026-12-14) | vs prior obs 2026-12-11: -2 bp | week-to-date -2.00 bp | week in progress | percentile in own history: 88
-- Treasury volatility: 20-day std of 10-yr daily moves (bp): 5.4 (as of 2026-12-14) | vs prior obs 2026-12-11: -0.2 | week-to-date -0.18 | week in progress | 4 wk trend: better | percentile in own history: 66
+- Policy expectations: 2-yr yield minus Fed funds: 0.53 pp (as of 2026-12-15) | vs prior obs 2026-12-14: -5 bp | week-to-date -7.00 bp | week in progress | percentile in own history: 85
+- Treasury volatility: 20-day std of 10-yr daily moves (bp): 5.4 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.0 | week-to-date -0.19 | week in progress | 4 wk trend: better | percentile in own history: 65
 
 ## Coincident indicators
 - Nonfarm payrolls, monthly change (thousands): -6 (as of 2026-11-01) | vs prior obs 2026-10-01: -150.0 | 3 mo trend: worse | percentile in own history: 9
-- Industrial production, year over year: 1.7% (as of 2026-10-01) | vs prior obs 2026-09-01: -0.0 | 3 mo trend: better | percentile in own history: 72
-- Real personal income ex-transfers, YoY: 0.8% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.3 | 3 mo trend: flat | percentile in own history: 18
-- Retail sales, year over year (nominal): 6.8% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.3 | 3 mo trend: better | percentile in own history: 82
+- Industrial production, year over year: 1.7% (as of 2026-10-01) | vs prior obs 2026-09-01: -0.0 | 3 mo trend: better | percentile in own history: 72 | STALE
+- Real personal income ex-transfers, YoY: 0.8% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.3 | 3 mo trend: flat | percentile in own history: 18 | STALE
+- Retail sales, year over year (nominal): 6.8% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.3 | 3 mo trend: better | percentile in own history: 82 | STALE
 - Sahm rule recession indicator: -0.03 pp (as of 2026-11-01) | vs prior obs 2026-10-01: -0.03 | 3 mo trend: flat | percentile in own history: 32
 - GDPNow, current-quarter estimate: 1.5% (as of 2026-10-01) | vs prior obs 2026-07-01: -1.8 | 1 qtr trend: worse | percentile in own history: 28
 - Real GDP growth (annualized, latest quarter): 4.3% (as of 2026-07-01) | vs prior obs 2026-04-01: +2.1 | 1 qtr trend: better | percentile in own history: 80
@@ -53,7 +53,7 @@ Stale: WTI crude oil (last 2026-12-08)
 - Average duration of unemployment (weeks): 27.4 (as of 2026-11-01) | vs prior obs 2026-10-01: +0.3 | 3 mo trend: worse | percentile in own history: 92
 - CPI, year over year: 3.7% (as of 2026-11-01) | vs prior obs 2026-09-01: +0.0 | 3 mo trend: flat | percentile in own history: 77
 - Core CPI, year over year: 2.9% (as of 2026-11-01) | vs prior obs 2026-09-01: +0.4 | 3 mo trend: worse | percentile in own history: 58
-- Core PCE, year over year: 3.3% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.1 | 3 mo trend: worse | percentile in own history: 74
+- Core PCE, year over year: 3.3% (as of 2026-10-01) | vs prior obs 2026-09-01: +0.1 | 3 mo trend: worse | percentile in own history: 74 | STALE
 - Commercial & industrial loans, year over year: 11.8% (as of 2026-12-02) | vs prior obs 2026-11-25: +0.2 | percentile in own history: 89
 
 ## Upcoming releases (next 30 days)
