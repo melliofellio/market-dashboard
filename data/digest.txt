@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Wed Dec 16, 2026 03:04 PM CST (after close run). 46 indicators; 5 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Wed Dec 16, 2026 03:47 PM CST (after close run). 46 indicators; 5 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 Stale: Building permits (thousands, annualized) (last 2026-10-01); Consumer sentiment (U. Michigan) (last 2026-10-01); M2 money supply, year over year (last 2026-10-01); Real personal income ex-transfers, YoY (last 2026-10-01); Core PCE, year over year (last 2026-10-01)
 
@@ -8,8 +8,8 @@ Stale: Building permits (thousands, annualized) (last 2026-10-01); Consumer sent
 - Dow Jones Industrial: 47,713.51 (as of 2026-12-15) | vs prior obs 2026-12-14: -1.62% | week-to-date -2.61% | week in progress | percentile in own history: 68
 - 10-year Treasury yield: 4.90% (as of 2026-12-16) | vs prior obs 2026-12-15: +6 bp | week-to-date +2.00 bp | week in progress | percentile in own history: 92
 - 2-year Treasury yield: 4.71% (as of 2026-12-16) | vs prior obs 2026-12-15: +4 bp | week-to-date -3.00 bp | week in progress | percentile in own history: 87
-- 4-week T-bill yield: 4.11% (as of 2026-12-14) | vs prior obs 2026-12-11: +0 bp | week-to-date +0.00 bp | week in progress | percentile in own history: 42
-- Fed funds (effective): 4.14% (as of 2026-12-14) | vs prior obs 2026-12-13: +0 bp | week-to-date +0.00 bp | week in progress | percentile in own history: 60
+- 4-week T-bill yield: 4.11% (as of 2026-12-15) | vs prior obs 2026-12-14: +0 bp | week-to-date +0.00 bp | week in progress | percentile in own history: 42
+- Fed funds (effective): 4.14% (as of 2026-12-15) | vs prior obs 2026-12-14: +0 bp | week-to-date +0.00 bp | week in progress | percentile in own history: 60
 - 10-year real yield (TIPS): 2.81% (as of 2026-12-16) | vs prior obs 2026-12-15: +4 bp | week-to-date +2.00 bp | week in progress | percentile in own history: 97
 - 10-year breakeven inflation: 2.07% (as of 2026-12-15) | vs prior obs 2026-12-14: -1 bp | week-to-date -2.00 bp | week in progress | percentile in own history: 2
 - 30-yr mortgage rate: 7.23% (as of 2026-12-10) | vs prior obs 2026-12-03: +2 bp | percentile in own history: 94
@@ -20,8 +20,8 @@ Stale: Building permits (thousands, annualized) (last 2026-10-01); Consumer sent
 - Ethereum (USD): $1,379 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.32% | week-to-date -6.13% | week in progress | percentile in own history: 0
 - Bitcoin vs 50-week MA, at the last weekly close: -34.0% (as of 2026-12-12) | vs prior obs 2026-12-05: +7.0 | percentile in own history: 8 | Latest daily close (2026-12-15) vs MA: -38.6% ($44,238) | 50-week MA: $72,087 | Last weekly close: $47,606 (2026-12-12)
 - Gold (XAU/USD spot): $3,705.83 (as of 2026-12-15) | vs prior obs 2026-12-14: +1.11% | week-to-date -0.62% | week in progress | percentile in own history: 23
-- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.3013 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.06% | week-to-date +0.27% | week in progress | percentile in own history: 94
-- Small caps vs large caps (IWM/SPY): 0.3726 (as of 2026-12-15) | vs prior obs 2026-12-14: -0.40% | week-to-date -0.17% | week in progress | percentile in own history: 55
+- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.3002 (as of 2026-12-16) | vs prior obs 2026-12-15: -0.36% | week-to-date -0.09% | week in progress | percentile in own history: 91
+- Small caps vs large caps (IWM/SPY): 0.3714 (as of 2026-12-16) | vs prior obs 2026-12-15: -0.33% | week-to-date -0.50% | week in progress | percentile in own history: 53
 
 ## Leading indicators
 - Yield curve: 10-yr minus 3-month: 0.51 pp (as of 2026-12-16) | vs prior obs 2026-12-15: +6 bp | week-to-date +0.00 bp | week in progress | 4 wk trend: worse | percentile in own history: 72
