@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Fri Dec 18, 2026 11:43 PM CST (after close run). 46 indicators; 3 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Sat Dec 19, 2026 11:40 AM CST (morning catch-up run). 46 indicators; 3 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 Stale: M2 money supply, year over year (last 2026-10-01); Real personal income ex-transfers, YoY (last 2026-10-01); Core PCE, year over year (last 2026-10-01)
 
@@ -20,8 +20,8 @@ Stale: M2 money supply, year over year (last 2026-10-01); Real personal income e
 - Ethereum (USD): $1,515 (as of 2026-12-18) | vs prior obs 2026-12-17: +5.52% | week-to-date +3.12% | week complete | percentile in own history: 3
 - Bitcoin vs 50-week MA, at the last weekly close: -34.0% (as of 2026-12-12) | vs prior obs 2026-12-05: +7.0 | percentile in own history: 8 | Latest daily close (2026-12-18) vs MA: -36.6% ($45,697) | 50-week MA: $72,087 | Last weekly close: $47,606 (2026-12-12)
 - Gold (XAU/USD spot): $3,655.01 (as of 2026-12-18) | vs prior obs 2026-12-17: -1.57% | week-to-date -1.99% | week complete | percentile in own history: 21
-- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.2957 (as of 2026-12-18) | vs prior obs 2026-12-17: +0.02% | week-to-date -1.60% | week complete | percentile in own history: 79
-- Small caps vs large caps (IWM/SPY): 0.3668 (as of 2026-12-18) | vs prior obs 2026-12-17: -0.43% | week-to-date -1.72% | week complete | percentile in own history: 42
+- Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.2956 (as of 2026-12-18) | vs prior obs 2026-12-17: +0.01% | week-to-date -1.61% | week complete | percentile in own history: 79
+- Small caps vs large caps (IWM/SPY): 0.3668 (as of 2026-12-18) | vs prior obs 2026-12-17: -0.43% | week-to-date -1.73% | week complete | percentile in own history: 42
 
 ## Leading indicators
 - Yield curve: 10-yr minus 3-month: 0.56 pp (as of 2026-12-18) | vs prior obs 2026-12-17: -3 bp | week-to-date +5.00 bp | week complete | 4 wk trend: worse | percentile in own history: 76
