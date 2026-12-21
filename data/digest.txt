@@ -1,6 +1,6 @@
-MARKET DASHBOARD DIGEST. Data generated Sat Dec 19, 2026 11:38 PM CST (after close run). 46 indicators; 3 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Mon Dec 21, 2026 12:16 AM CST (morning catch-up run). 46 indicators; 4 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
-Stale: M2 money supply, year over year (last 2026-10-01); Real personal income ex-transfers, YoY (last 2026-10-01); Core PCE, year over year (last 2026-10-01)
+Stale: WTI crude oil (last 2026-12-15); M2 money supply, year over year (last 2026-10-01); Real personal income ex-transfers, YoY (last 2026-10-01); Core PCE, year over year (last 2026-10-01)
 
 ## Market snapshot
 - S&P 500: 7,196.60 (as of 2026-12-17) | vs prior obs 2026-12-16: +3.19% | week-to-date +1.85% | week in progress | percentile in own history: 80 | From record high: -8.0% | Record close: 7,818.93 (2026-10-06)
@@ -14,12 +14,12 @@ Stale: M2 money supply, year over year (last 2026-10-01); Real personal income e
 - 10-year breakeven inflation: 2.14% (as of 2026-12-18) | vs prior obs 2026-12-17: +1 bp | week-to-date +5.00 bp | week complete | percentile in own history: 6
 - 30-yr mortgage rate: 7.15% (as of 2026-12-17) | vs prior obs 2026-12-10: -8 bp | percentile in own history: 90
 - US dollar (broad, trade-weighted): 125.16 (as of 2026-12-11) | vs prior obs 2026-12-10: -0.03% | week-to-date +0.46% | week complete | percentile in own history: 86
-- WTI crude oil: $77.73 (as of 2026-12-15) | vs prior obs 2026-12-14: -1.84% | week-to-date -1.61% | week in progress | percentile in own history: 60
+- WTI crude oil: $77.73 (as of 2026-12-15) | vs prior obs 2026-12-14: -1.84% | week-to-date -1.61% | week in progress | percentile in own history: 60 | STALE
 - VIX (S&P 500 implied volatility): 17.39 (as of 2026-12-18) | vs prior obs 2026-12-17: -2.99 | week-to-date -5.86 | week complete | percentile in own history: 59
-- Bitcoin (USD): $47,045 (as of 2026-12-19) | vs prior obs 2026-12-18: +2.95% | week-to-date -1.10% | week complete | percentile in own history: 2
-- Ethereum (USD): $1,563 (as of 2026-12-19) | vs prior obs 2026-12-18: +3.18% | week-to-date +6.40% | week complete | percentile in own history: 3
-- Bitcoin vs 50-week MA, at the last weekly close: -33.9% (as of 2026-12-19) | vs prior obs 2026-12-12: +0.0 | percentile in own history: 11 | Latest daily close (2026-12-19) vs MA: -33.9% ($47,045) | 50-week MA: $71,216 | Last weekly close: $47,045 (2026-12-19)
-- Gold (XAU/USD spot): $3,654.03 (as of 2026-12-19) | vs prior obs 2026-12-18: -0.03% | week-to-date -2.01% | week complete | percentile in own history: 20
+- Bitcoin (USD): $46,403 (as of 2026-12-20) | vs prior obs 2026-12-19: -1.37% | week-to-date -2.45% | week complete | percentile in own history: 2
+- Ethereum (USD): $1,540 (as of 2026-12-20) | vs prior obs 2026-12-19: -1.46% | week-to-date +4.85% | week complete | percentile in own history: 3
+- Bitcoin vs 50-week MA, at the last weekly close: -33.9% (as of 2026-12-19) | vs prior obs 2026-12-12: +0.0 | percentile in own history: 11 | Latest daily close (2026-12-20) vs MA: -34.8% ($46,403) | 50-week MA: $71,216 | Last weekly close: $47,045 (2026-12-19)
+- Gold (XAU/USD spot): $3,654.02 (as of 2026-12-20) | vs prior obs 2026-12-19: -0.00% | week-to-date -2.01% | week complete | percentile in own history: 20
 - Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.2956 (as of 2026-12-18) | vs prior obs 2026-12-17: +0.01% | week-to-date -1.61% | week complete | percentile in own history: 79
 - Small caps vs large caps (IWM/SPY): 0.3668 (as of 2026-12-18) | vs prior obs 2026-12-17: -0.43% | week-to-date -1.73% | week complete | percentile in own history: 42
 
