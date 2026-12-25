@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Fri Dec 25, 2026 12:56 AM CST (morning catch-up run). 46 indicators; 0 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Fri Dec 25, 2026 01:21 PM CST (after close run). 46 indicators; 0 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 
 ## Market snapshot
