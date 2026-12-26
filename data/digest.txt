@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Fri Dec 25, 2026 01:21 PM CST (after close run). 46 indicators; 0 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Sat Dec 26, 2026 12:37 AM CST (morning catch-up run). 46 indicators; 0 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 
 ## Market snapshot
@@ -15,10 +15,10 @@ Each indicator has its own as-of date. Week-to-date is measured from the prior w
 - US dollar (broad, trade-weighted): 125.88 (as of 2026-12-18) | vs prior obs 2026-12-17: +0.08% | week-to-date +0.57% | week complete | percentile in own history: 87
 - WTI crude oil: $86.64 (as of 2026-12-22) | vs prior obs 2026-12-21: +2.57% | week-to-date +3.55% | week in progress | percentile in own history: 82
 - VIX (S&P 500 implied volatility): 14.82 (as of 2026-12-24) | vs prior obs 2026-12-23: -0.86 | week-to-date -2.57 | week in progress | percentile in own history: 21
-- Bitcoin (USD): $49,181 (as of 2026-12-24) | vs prior obs 2026-12-23: +4.63% | week-to-date +5.99% | week in progress | percentile in own history: 3
-- Ethereum (USD): $1,560 (as of 2026-12-24) | vs prior obs 2026-12-23: +2.34% | week-to-date +1.28% | week in progress | percentile in own history: 3
-- Bitcoin vs 50-week MA, at the last weekly close: -33.9% (as of 2026-12-19) | vs prior obs 2026-12-12: +0.0 | percentile in own history: 11 | Latest daily close (2026-12-24) vs MA: -30.9% ($49,181) | 50-week MA: $71,216 | Last weekly close: $47,045 (2026-12-19)
-- Gold (XAU/USD spot): $3,636.86 (as of 2026-12-24) | vs prior obs 2026-12-23: +0.73% | week-to-date -0.47% | week in progress | percentile in own history: 22
+- Bitcoin (USD): $49,873 (as of 2026-12-25) | vs prior obs 2026-12-24: +1.41% | week-to-date +7.48% | week complete | percentile in own history: 4
+- Ethereum (USD): $1,588 (as of 2026-12-25) | vs prior obs 2026-12-24: +1.80% | week-to-date +3.10% | week complete | percentile in own history: 5
+- Bitcoin vs 50-week MA, at the last weekly close: -33.9% (as of 2026-12-19) | vs prior obs 2026-12-12: +0.0 | percentile in own history: 11 | Latest daily close (2026-12-25) vs MA: -30.0% ($49,873) | 50-week MA: $71,216 | Last weekly close: $47,045 (2026-12-19)
+- Gold (XAU/USD spot): $3,639.60 (as of 2026-12-25) | vs prior obs 2026-12-24: +0.08% | week-to-date -0.39% | week complete | percentile in own history: 22
 - Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.2943 (as of 2026-12-24) | vs prior obs 2026-12-23: +0.04% | week-to-date -0.45% | week in progress | percentile in own history: 75
 - Small caps vs large caps (IWM/SPY): 0.3621 (as of 2026-12-24) | vs prior obs 2026-12-23: -0.30% | week-to-date -1.27% | week in progress | percentile in own history: 29
 
@@ -34,7 +34,7 @@ Each indicator has its own as-of date. Week-to-date is measured from the prior w
 - M2 money supply, year over year: 6.2% (as of 2026-11-01) | vs prior obs 2026-10-01: +0.3 | 3 mo trend: flat | percentile in own history: 71
 - Bank reserves at the Fed: $2,996B (as of 2026-12-16) | vs prior obs 2026-12-09: +0.11% | 4 wk trend: flat | percentile in own history: 17
 - Reverse repo facility (overnight): $1B (as of 2026-12-24) | vs prior obs 2026-12-23: -0.6 | week-to-date +0.38 | week in progress | percentile in own history: 17
-- Net liquidity (Fed assets - Treasury cash - reverse repo): $5,890B (as of 2026-12-16) | vs prior obs 2026-12-09: +0.25% | 4 wk trend: better | percentile in own history: 38
+- Net liquidity (Fed assets - Treasury cash - reverse repo): $5,890B (as of 2026-12-16) | vs prior obs 2026-12-09: +0.25% | 4 wk trend: better | percentile in own history: 39
 - Policy expectations: 2-yr yield minus Fed funds: 0.71 pp (as of 2026-12-24) | vs prior obs 2026-12-23: -1 bp | week-to-date +4.00 bp | week in progress | percentile in own history: 92
 - Treasury volatility: 20-day std of 10-yr daily moves (bp): 5.2 (as of 2026-12-24) | vs prior obs 2026-12-23: -0.2 | week-to-date -0.80 | week in progress | 4 wk trend: better | percentile in own history: 59
 
