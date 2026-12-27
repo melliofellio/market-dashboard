@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Sat Dec 26, 2026 12:07 PM CST (after close run). 46 indicators; 0 stale; 2 source failures.
+MARKET DASHBOARD DIGEST. Data generated Sun Dec 27, 2026 12:30 AM CST (morning catch-up run). 46 indicators; 0 stale; 2 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 
 ## Market snapshot
@@ -15,10 +15,10 @@ Each indicator has its own as-of date. Week-to-date is measured from the prior w
 - US dollar (broad, trade-weighted): 125.88 (as of 2026-12-18) | vs prior obs 2026-12-17: +0.08% | week-to-date +0.57% | week complete | percentile in own history: 87
 - WTI crude oil: $86.64 (as of 2026-12-22) | vs prior obs 2026-12-21: +2.57% | week-to-date +3.55% | week in progress | percentile in own history: 82
 - VIX (S&P 500 implied volatility): 14.82 (as of 2026-12-24) | vs prior obs 2026-12-23: -0.86 | week-to-date -2.57 | week in progress | percentile in own history: 21
-- Bitcoin (USD): $49,873 (as of 2026-12-25) | vs prior obs 2026-12-24: +1.41% | week-to-date +7.48% | week complete | percentile in own history: 4
-- Ethereum (USD): $1,588 (as of 2026-12-25) | vs prior obs 2026-12-24: +1.80% | week-to-date +3.10% | week complete | percentile in own history: 5
-- Bitcoin vs 50-week MA, at the last weekly close: -33.9% (as of 2026-12-19) | vs prior obs 2026-12-12: +0.0 | percentile in own history: 11 | Latest daily close (2026-12-25) vs MA: -30.0% ($49,873) | 50-week MA: $71,216 | Last weekly close: $47,045 (2026-12-19)
-- Gold (XAU/USD spot): $3,639.60 (as of 2026-12-25) | vs prior obs 2026-12-24: +0.08% | week-to-date -0.39% | week complete | percentile in own history: 22
+- Bitcoin (USD): $49,304 (as of 2026-12-26) | vs prior obs 2026-12-25: -1.14% | week-to-date +6.25% | week complete | percentile in own history: 4
+- Ethereum (USD): $1,578 (as of 2026-12-26) | vs prior obs 2026-12-25: -0.63% | week-to-date +2.46% | week complete | percentile in own history: 5
+- Bitcoin vs 50-week MA, at the last weekly close: -30.0% (as of 2026-12-26) | vs prior obs 2026-12-19: +4.0 | percentile in own history: 16 | Latest daily close (2026-12-26) vs MA: -30.0% ($49,304) | 50-week MA: $70,395 | Last weekly close: $49,304 (2026-12-26)
+- Gold (XAU/USD spot): $3,639.78 (as of 2026-12-26) | vs prior obs 2026-12-25: +0.00% | week-to-date -0.39% | week complete | percentile in own history: 22
 - Breadth proxy: equal-weight vs cap-weight (RSP/SPY): 0.2943 (as of 2026-12-24) | vs prior obs 2026-12-23: +0.04% | week-to-date -0.45% | week in progress | percentile in own history: 75
 - Small caps vs large caps (IWM/SPY): 0.3621 (as of 2026-12-24) | vs prior obs 2026-12-23: -0.30% | week-to-date -1.27% | week in progress | percentile in own history: 29
 
