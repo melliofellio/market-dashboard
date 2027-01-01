@@ -1,4 +1,4 @@
-MARKET DASHBOARD DIGEST. Data generated Fri Jan 01, 2027 01:37 AM CST (morning catch-up run). 46 indicators; 7 stale; 9 source failures.
+MARKET DASHBOARD DIGEST. Data generated Fri Jan 01, 2027 11:44 AM CST (morning catch-up run). 46 indicators; 7 stale; 9 source failures.
 Each indicator has its own as-of date. Week-to-date is measured from the prior week's last observation.
 Stale: 10-year Treasury yield (last 2026-12-31); 2-year Treasury yield (last 2026-12-31); 10-year real yield (TIPS) (last 2026-12-31); Yield curve: 10-yr minus 3-month (last 2026-12-31); Yield curve: 10-yr minus 2-year (last 2026-12-31); Policy expectations: 2-yr yield minus Fed funds (last 2026-12-31); Treasury volatility: 20-day std of 10-yr daily moves (bp) (last 2026-12-31)
 
